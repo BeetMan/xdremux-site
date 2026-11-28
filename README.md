@@ -63,9 +63,9 @@ CHROME_PATH=/path/to/chrome node tools/preview.mjs   # 自定义浏览器路径
 - **零图片讲故事**：Hero 与 HDR 叙事里的黄昏场景由 `<canvas>` 程序化绘制，用同一份几何生成 `hdr` / `sdr` / `gain` 三套色板，再通过 CSS `clip-path` 擦拭做「同一张照片，不同设备观感」的对比；其余演示（摄影风格、人像景深、Live Photo、批量队列）全部是 CSS / SVG。
 - **滚动叙事**：HDR 段是 `420vh` 的 sticky 舞台，滚动只写 CSS 自定义属性（`--s` / `--gain` / `--wipe`），不在滚动帧里读写布局；`prefers-reduced-motion` 下自动降级为「静态图 + 4 列文案」。
 - **交互**：轮播自动播放 / 暂停 / 重播 / 进度圆点；输出模式自动切换、用户点过即停；风格盘与光圈滑杆、按住播放实况；App 截图 Tab 支持方向键；导航随浅色章节自动反色。
-- **版本与下载**：内置 v0.4.7 的静态下载链接作为兜底，页面加载后尝试请求 GitHub Releases API 更新到最新版；请求失败时保持兜底链接。按 UA 识别平台，把 Hero 按钮换成对应安装包并把下载卡片标记为「当前设备」。
-  鸿蒙原生版单独发布在 `harmony-v*` Release（当前 `harmony-v0.5.4`），不会出现在 Flutter 版的 latest 里，所以它始终走 `RELEASE.nativeTag` 兜底链接。
-  原生 Apple 版（SwiftUI）同理，发布在 `apple-v*` 预发布里（当前 `apple-v0.1.1`），走 `RELEASE.appleTag` 兜底链接。
+- **版本与下载**：内置 v0.4.8 的静态下载链接作为兜底，页面加载后尝试请求 GitHub Releases API 更新到最新版；请求失败时保持兜底链接。按 UA 识别平台，把 Hero 按钮换成对应安装包并把下载卡片标记为「当前设备」。
+  鸿蒙原生版单独发布在 `harmony-v*` Release（当前 `harmony-v0.5.5`），不会出现在 Flutter 版的 latest 里，所以它始终走 `RELEASE.nativeTag` 兜底链接。
+  原生 Apple 版（SwiftUI）同理，发布在 `apple-v*` 预发布里（当前 `apple-v0.1.2`），走 `RELEASE.appleTag` 兜底链接。
 
 ## 发新版时要改的地方
 

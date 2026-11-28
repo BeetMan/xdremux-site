@@ -532,7 +532,7 @@ button{font-family:inherit}
 </head>
 <body>
 
-<div class="ribbon"><div class="wrap"><p>全新原生 XDRemux iOS 版，现已开启 TestFlight 公测。<a href="https://testflight.apple.com/join/hPrW1UWn" target="_blank" rel="noopener">抢先体验 ›</a></p></div></div>
+<div class="ribbon"><div class="wrap"><p>XDRemux 0.4.8 现已发布，macOS / iOS 接入 VideoToolbox 硬件编码，统一规范 HDR 写入。<a href="https://github.com/BeetMan/XDRemux-Flutter/blob/main/tools/installer/RELEASE_NOTES_v0.4.8.md" target="_blank" rel="noopener">查看更新记录 ›</a></p></div></div>
 
 <header class="nav" id="nav">
   <div class="wrap">
@@ -918,7 +918,7 @@ button{font-family:inherit}
       <header class="sec-head center" data-reveal>
         <p class="eyebrow">抢先看</p>
         <h2 class="sec-title">原生 Apple 版。<br>预发布已推出。</h2>
-        <p class="lead">SwiftUI 打造全新界面，内核依然是那套 Rust 引擎。<br class="br-l">iPhone、iPad 与 Mac 都能用，0.1.1 预发布版现已可下载。<br class="br-l">新增逐张独立转换设置、iOS 一键存入照片，以及批量清除已完成项。</p>
+        <p class="lead">SwiftUI 打造全新界面，内核依然是那套 Rust 引擎。<br class="br-l">iPhone、iPad 与 Mac 都能用，0.1.2 预发布版现已可下载。<br class="br-l">默认启用 VideoToolbox 硬件编码，支持全屏查看与按压对比 SDR。</p>
         <div class="peek-cta"><a class="btn" href="https://testflight.apple.com/join/hPrW1UWn" target="_blank" rel="noopener">加入 iOS 版 TestFlight</a><a class="more" href="#download">下载 macOS 版 ›</a></div>
       </header>
       <ul class="peek-grid">
@@ -926,7 +926,7 @@ button{font-family:inherit}
         <li data-reveal style="--d:.08s"><figure class="peek-shot"><div class="bezel"><img src="assets/native-detail-apple.webp" width="1600" height="1226" alt="XDRemux 原生 iOS 版开发截图：夜空云层照片的 HDR 预览与转换选项" loading="lazy"></div><figcaption><strong>高光，先睹为快。</strong>转换之前就能看到 HDR，一键对比 SDR。</figcaption></figure></li>
         <li data-reveal style="--d:.16s"><figure class="peek-shot"><div class="bezel"><img src="assets/native-queue-apple.webp" width="1600" height="1226" alt="XDRemux 原生 iOS 版开发截图：海景照片旁的 Apple 标准与摄影风格选项" loading="lazy"></div><figcaption><strong>选项，触手可及。</strong>输出模式与摄影风格，就在照片旁边。</figcaption></figure></li>
       </ul>
-      <p class="peek-note">截图来自 iPhone Duo 模拟器上的开发版本，与 0.1.1 预发布版可能略有不同。 <a class="more" href="#download">下载预发布版 ›</a> <a class="more" href="https://github.com/BeetMan/XDRemux-Flutter/releases/tag/apple-v0.1.1" target="_blank" rel="noopener">查看 0.1.1 更新 ›</a></p>
+      <p class="peek-note">截图来自 iPhone Duo 模拟器上的开发版本，与 0.1.2 预发布版可能略有不同。 <a class="more" href="#download">下载预发布版 ›</a> <a class="more" href="https://github.com/BeetMan/XDRemux-Flutter/releases/tag/apple-v0.1.2" target="_blank" rel="noopener">查看 0.1.2 更新 ›</a></p>
     </div>
   </section>
 
@@ -935,7 +935,7 @@ button{font-family:inherit}
     <div class="wrap">
       <header class="sec-head center" data-reveal>
         <h2 class="sec-title">哪个版本适合你？</h2>
-        <p class="lead">XDRemux <span data-version>v0.4.7</span>，免费下载。</p>
+        <p class="lead">XDRemux <span data-version>v0.4.8</span>，免费下载。</p>
       </header>
       <div class="cmp-scroll" data-reveal>
         <ul class="cmp">
@@ -944,7 +944,7 @@ button{font-family:inherit}
             <div class="cmp-tags"></div>
             <h3>Windows</h3>
             <p class="cmp-kind">x64 · Setup.exe</p>
-            <a class="btn btn-md" data-asset="windows" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.7/XDRemux-Windows-0.4.7-Setup.exe" target="_blank" rel="noopener">下载</a>
+            <a class="btn btn-md" data-asset="windows" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.8/XDRemux-Windows-0.4.8-Setup.exe" target="_blank" rel="noopener">下载</a>
             <p class="cf"><span>安装</span>运行安装器，无需另装 ffmpeg</p>
             <p class="cf"><span>导入</span>拖放或选择文件</p>
             <p class="cf"><span>长时间任务</span>最小化到托盘继续转换</p>
@@ -954,7 +954,7 @@ button{font-family:inherit}
             <div class="cmp-tags"></div>
             <h3>macOS</h3>
             <p class="cmp-kind">Apple Silicon · DMG</p>
-            <a class="btn btn-md" data-asset="macos" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.7/XDRemux-macOS-0.4.7.dmg" target="_blank" rel="noopener">下载</a>
+            <a class="btn btn-md" data-asset="macos" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.8/XDRemux-macOS-0.4.8.dmg" target="_blank" rel="noopener">下载</a>
             <p class="cf"><span>安装</span>拖入「应用程序」，首次打开需手动允许<sup><a class="fn-ref" href="#fn-1">1</a></sup></p>
             <p class="cf"><span>导入</span>选择文件</p>
             <p class="cf"><span>导出</span>写入输出目录</p>
@@ -964,8 +964,8 @@ button{font-family:inherit}
             <div class="cmp-tags"><span class="tag tag-preview">预览</span></div>
             <h3>Linux</h3>
             <p class="cmp-kind">x64 · AppImage</p>
-            <a class="btn btn-md" data-asset="linux" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.7/XDRemux-Linux-0.4.7-x64.AppImage" target="_blank" rel="noopener">下载</a>
-            <p class="cf"><span>安装</span>AppImage 加执行权限后运行，或 <a class="cmp-alt" data-asset="linuxTar" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.7/XDRemux-Linux-0.4.7-x64.tar.gz" target="_blank" rel="noopener">tar.gz</a></p>
+            <a class="btn btn-md" data-asset="linux" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.8/XDRemux-Linux-0.4.8-x64.AppImage" target="_blank" rel="noopener">下载</a>
+            <p class="cf"><span>安装</span>AppImage 加执行权限后运行，或 <a class="cmp-alt" data-asset="linuxTar" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.8/XDRemux-Linux-0.4.8-x64.tar.gz" target="_blank" rel="noopener">tar.gz</a></p>
             <p class="cf"><span>导入</span>拖放或命令行导入</p>
             <p class="cf"><span>导出</span>写入输出目录；托盘与通知暂未接入</p>
           </li>
@@ -974,7 +974,7 @@ button{font-family:inherit}
             <div class="cmp-tags"></div>
             <h3>Android</h3>
             <p class="cmp-kind">arm64 · APK</p>
-            <a class="btn btn-md" data-asset="android" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.7/XDRemux-Android-0.4.7.apk" target="_blank" rel="noopener">下载</a>
+            <a class="btn btn-md" data-asset="android" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.8/XDRemux-Android-0.4.8.apk" target="_blank" rel="noopener">下载</a>
             <p class="cf"><span>安装</span>安装 APK</p>
             <p class="cf"><span>导入</span>选择器或分享接收</p>
             <p class="cf"><span>长时间任务</span>前台服务后台转换</p>
@@ -984,7 +984,7 @@ button{font-family:inherit}
             <div class="cmp-tags"><span class="tag tag-unsigned">未签名</span></div>
             <h3>iOS</h3>
             <p class="cmp-kind">IPA</p>
-            <a class="btn btn-md" data-asset="ios" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.7/XDRemux-iOS-0.4.7-unsigned.ipa" target="_blank" rel="noopener">下载</a>
+            <a class="btn btn-md" data-asset="ios" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.8/XDRemux-iOS-0.4.8-unsigned.ipa" target="_blank" rel="noopener">下载</a>
             <p class="cf"><span>安装</span>自行签名后侧载<sup><a class="fn-ref" href="#fn-1">1</a></sup></p>
             <p class="cf"><span>导入</span>相册、文件与分享扩展</p>
             <p class="cf"><span>导出</span>保存为 Live Photo 或分享 .pvt</p>
@@ -994,7 +994,7 @@ button{font-family:inherit}
             <div class="cmp-tags"><span class="tag tag-unsigned">未签名</span></div>
             <h3>HarmonyOS</h3>
             <p class="cmp-kind">Flutter · HAP</p>
-            <a class="btn btn-md" data-asset="harmony" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.7/XDRemux-HarmonyOS-0.4.7-unsigned.hap" target="_blank" rel="noopener">下载</a>
+            <a class="btn btn-md" data-asset="harmony" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/v0.4.8/XDRemux-HarmonyOS-0.4.8-unsigned.hap" target="_blank" rel="noopener">下载</a>
             <p class="cf"><span>安装</span>DevEco Studio 本地签名<sup><a class="fn-ref" href="#fn-1">1</a></sup></p>
             <p class="cf"><span>导入</span>系统选择器或分享</p>
             <p class="cf"><span>导出</span>保存到图库或分享</p>
@@ -1003,19 +1003,19 @@ button{font-family:inherit}
             <svg class="cmp-ico" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="19" y="7" width="22" height="46" rx="5"/><path d="M27 11h6M25 24h10v10H25Z"/></svg>
             <div class="cmp-tags"><span class="tag tag-unsigned">未签名</span><span class="tag tag-preview">预览版</span></div>
             <h3>HarmonyOS 原生</h3>
-            <p class="cmp-kind">ArkUI · <span data-native-version>0.5.4</span></p>
-            <a class="btn btn-md" data-asset="harmonyNative" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/harmony-v0.5.4/XDRemux-HarmonyOS-Native-0.5.4-unsigned.hap" target="_blank" rel="noopener">下载</a>
+            <p class="cmp-kind">ArkUI · <span data-native-version>0.5.5</span></p>
+            <a class="btn btn-md" data-asset="harmonyNative" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/harmony-v0.5.5/XDRemux-HarmonyOS-Native-0.5.5-unsigned.hap" target="_blank" rel="noopener">下载</a>
             <p class="cf"><span>安装</span>本地签名后安装</p>
             <p class="cf"><span>界面</span>ArkTS / ArkUI 原生实现</p>
             <p class="cf"><span>共存</span>独立包名，可与 Flutter 版共存</p>
           </li>
           <li class="cmp-col" data-platform="appleNative">
             <svg class="cmp-ico" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="14" width="34" height="23" rx="2.5"/><path d="M2 42h40"/><rect x="40" y="20" width="16" height="30" rx="4"/><path d="M45.5 23.5h5"/></svg>
-            <div class="cmp-tags"><span class="tag tag-unsigned">未签名</span><span class="tag tag-preview">预发布</span></div>
+            <div class="cmp-tags"><span class="tag tag-preview">预发布</span></div>
             <h3>Apple 原生</h3>
-            <p class="cmp-kind">SwiftUI · <span data-apple-version>0.1.1</span></p>
-            <a class="btn btn-md" data-asset="appleMac" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/apple-v0.1.1/XDRemux-Apple-macOS-0.1.1.dmg" target="_blank" rel="noopener">下载 macOS 版</a>
-            <p class="cf"><span>安装</span>iOS 版可加入 <a class="cmp-alt" href="https://testflight.apple.com/join/hPrW1UWn" target="_blank" rel="noopener">TestFlight</a> 测试，或用 <a class="cmp-alt" data-asset="appleIos" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/apple-v0.1.1/XDRemux-Apple-iOS-0.1.1-unsigned.ipa" target="_blank" rel="noopener">未签名 IPA</a> 自行签名侧载<sup><a class="fn-ref" href="#fn-1">1</a></sup></p>
+            <p class="cmp-kind">SwiftUI · <span data-apple-version>0.1.2</span></p>
+            <a class="btn btn-md" data-asset="appleMac" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/apple-v0.1.2/XDRemux-Apple-macOS-0.1.2.dmg" target="_blank" rel="noopener">下载 macOS 版</a>
+            <p class="cf"><span>安装</span>iOS 版可加入 <a class="cmp-alt" href="https://testflight.apple.com/join/hPrW1UWn" target="_blank" rel="noopener">TestFlight</a> 测试，或用 <a class="cmp-alt" data-asset="appleIos" href="https://github.com/BeetMan/XDRemux-Flutter/releases/download/apple-v0.1.2/XDRemux-Apple-iOS-0.1.2-unsigned.ipa" target="_blank" rel="noopener">未签名 IPA</a> 自行签名侧载<sup><a class="fn-ref" href="#fn-1">1</a></sup></p>
             <p class="cf"><span>界面</span>SwiftUI 原生实现，iPhone、iPad 与 Mac</p>
             <p class="cf"><span>共存</span>独立 Bundle ID，可与 Flutter 版共存</p>
           </li>
@@ -1024,7 +1024,7 @@ button{font-family:inherit}
       <div class="dl-more">
         <span>Linux 桌面为 x64 预览版；Windows ARM64 安装包仍为实验性，暂不提供。</span>
         <a class="more" href="https://github.com/BeetMan/XDRemux-Flutter/releases" target="_blank" rel="noopener">全部版本 ›</a>
-        <a class="more" href="https://github.com/BeetMan/XDRemux-Flutter/blob/feat/harmony-native/README.md" target="_blank" rel="noopener">鸿蒙原生版说明 ›</a>
+        <a class="more" href="https://github.com/BeetMan/XDRemux-Flutter/blob/main/apps/harmony/README.md" target="_blank" rel="noopener">鸿蒙原生版说明 ›</a>
       </div>
     </div>
   </section>
@@ -1035,7 +1035,7 @@ button{font-family:inherit}
   <section class="fnotes" aria-label="脚注">
     <div class="wrap">
       <ol>
-        <li id="fn-1">iOS 与 HarmonyOS 安装包未签名，不能像商店应用一样直接安装。Flutter iOS 版未通过 App Store / TestFlight 分发；HarmonyOS 请通过 DevEco Studio 配置本地签名。macOS 版未经 Apple 公证，首次打开会被 Gatekeeper 拦截，请在「系统设置 › 隐私与安全性」中允许，或右键点按 app 选择「打开」；目前仅支持 Apple Silicon（M 系列），Intel Mac 可以启动但无法完成转换。iOS 最低支持 iOS 15.0；Android 仅提供 arm64 安装包（最低 API 24）；Linux 为 x64 预览版，需要 glibc 2.35 及以上，系统托盘与完成通知暂未接入。Apple 原生版 0.1.1 为预发布版：macOS 包仅做 ad-hoc 签名、未经公证，需要 macOS 14 及以上的 Apple Silicon Mac；iOS 版需要 iOS 17 及以上，可通过 TestFlight 公开测试安装（需先安装 TestFlight 应用，测试版有效期以 TestFlight 显示为准），也可下载未签名 IPA 自行签名后侧载，签名时需为主应用和分享扩展签上同一个 App Group，分享扩展才可用。</li>
+        <li id="fn-1">iOS 与 HarmonyOS 安装包未签名，不能像商店应用一样直接安装。Flutter iOS 版未通过 App Store / TestFlight 分发；HarmonyOS 请通过 DevEco Studio 配置本地签名。Flutter macOS 版（<code>XDRemux Flutter.app</code>）未经 Apple 公证，首次打开会被 Gatekeeper 拦截，可双击安装包底部的「打开隐私与安全性」快捷入口在系统设置中允许，或右键点按 app 选择「打开」；目前仅支持 Apple Silicon（M 系列），Intel Mac 可以启动但无法完成转换。iOS 最低支持 iOS 15.0；Android 仅提供 arm64 安装包（最低 API 24）；Linux 为 x64 预览版，需要 glibc 2.35 及以上，系统托盘与完成通知暂未接入。Apple 原生版 0.1.2 为预发布版：macOS 包（<code>XDRemux.app</code>）已通过 Developer ID 签名与 Apple 公证，需要 macOS 14 及以上的 Apple Silicon Mac，可与 <code>XDRemux Flutter.app</code> 同机共存；iOS 版需要 iOS 17 及以上，可通过 TestFlight 公开测试安装（需先安装 TestFlight 应用，测试版有效期以 TestFlight 显示为准），也可下载未签名 IPA 自行签名后侧载，签名时需为主应用和分享扩展签上同一个 App Group，分享扩展才可用。</li>
         <li id="fn-2">ProXDR 转换支持 LHDR / UHDR 容器。选择器接受 HEIC / HEIF / JPEG，但扩展名正确不代表能完成所有转换，能力取决于照片内部结构。纯 Rust 解码暂不支持 4:2:2 / 4:4:4 HEVC，部分 iPhone HEIC 截图可能失败。转换失败时，可在应用内的编解码诊断中查看当前平台的解码能力与失败原因，并复制诊断信息。带 P3 / sRGB 等 RGB ICC 的 JPEG 会在 HEIC 主图与主体瓦片中保留源色彩配置，CMYK / 灰阶等不支持的 ICC 会明确报错；部分小米 / 红米 Ultra HDR JPG 在 ISO 元数据版本不受支持时会回退到 Adobe HDR XMP，照片详情会注明「HDR 解析失败」的原因。MPF 索引只列出主图、又没有增益图的 JPEG（如部分 OPPO Find N5 大师模式实况）按普通 SDR 照片处理。</li>
         <li id="fn-3">HDR 能否显示、图库是否允许继续编辑，取决于目标应用与设备。OPPO 图库对兼容文件再次编辑后，HDR 增益图仍可能丢失。本页照片与界面效果为示意图，并非实拍或实际输出。</li>
         <li id="fn-4">Apple 摄影风格、人像及 Live Photo 包含实验性实现，实际效果取决于原始照片结构、系统版本和目标设备。请保留原图，先用少量照片验证自己的工作流。</li>
@@ -1101,25 +1101,25 @@ button{font-family:inherit}
   /* ---------- release links ---------- */
   const REPO = 'BeetMan/XDRemux-Flutter';
   const RELEASE = {
-    tag: 'v0.4.7',
-    version: '0.4.7',
+    tag: 'v0.4.8',
+    version: '0.4.8',
     // 原生鸿蒙版单独发布在 harmony-v* Release 里，不随 Flutter 版的 latest 一起出现。
-    nativeTag: 'harmony-v0.5.4',
-    nativeVersion: '0.5.4',
+    nativeTag: 'harmony-v0.5.5',
+    nativeVersion: '0.5.5',
     // 原生 Apple 版（SwiftUI）发布在 apple-v* 预发布里，同样走兜底链接。
-    appleTag: 'apple-v0.1.1',
-    appleVersion: '0.1.1',
+    appleTag: 'apple-v0.1.2',
+    appleVersion: '0.1.2',
     files: {
-      windows: 'XDRemux-Windows-0.4.7-Setup.exe',
-      macos: 'XDRemux-macOS-0.4.7.dmg',
-      android: 'XDRemux-Android-0.4.7.apk',
-      ios: 'XDRemux-iOS-0.4.7-unsigned.ipa',
-      linux: 'XDRemux-Linux-0.4.7-x64.AppImage',
-      linuxTar: 'XDRemux-Linux-0.4.7-x64.tar.gz',
-      harmony: 'XDRemux-HarmonyOS-0.4.7-unsigned.hap',
-      harmonyNative: 'XDRemux-HarmonyOS-Native-0.5.4-unsigned.hap',
-      appleMac: 'XDRemux-Apple-macOS-0.1.1.dmg',
-      appleIos: 'XDRemux-Apple-iOS-0.1.1-unsigned.ipa'
+      windows: 'XDRemux-Windows-0.4.8-Setup.exe',
+      macos: 'XDRemux-macOS-0.4.8.dmg',
+      android: 'XDRemux-Android-0.4.8.apk',
+      ios: 'XDRemux-iOS-0.4.8-unsigned.ipa',
+      linux: 'XDRemux-Linux-0.4.8-x64.AppImage',
+      linuxTar: 'XDRemux-Linux-0.4.8-x64.tar.gz',
+      harmony: 'XDRemux-HarmonyOS-0.4.8-unsigned.hap',
+      harmonyNative: 'XDRemux-HarmonyOS-Native-0.5.5-unsigned.hap',
+      appleMac: 'XDRemux-Apple-macOS-0.1.2.dmg',
+      appleIos: 'XDRemux-Apple-iOS-0.1.2-unsigned.ipa'
     }
   };
   const PATTERNS = {
